@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Carpe Diem salmon: flat, side view, facing right. Source for the PNG icons
+       (run `npm run icons` after editing). -->
+  <g stroke="#8e3426" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tail -->
+    <path d="M34 60 L9 41 L19 64 L9 87 L34 68 Z" fill="#d65a43"/>
+    <!-- dorsal fin -->
+    <path d="M60 45 C64 33 76 30 86 41 Z" fill="#d65a43"/>
+    <!-- anal fin -->
+    <path d="M58 84 L52 97 L72 87 Z" fill="#d65a43"/>
+    <!-- body -->
+    <path d="M119 64 C113 48 89 38 63 42 C47 45 37 52 31 59 L31 69 C37 76 47 83 63 86 C89 90 113 80 119 64 Z" fill="#f2806a"/>
+  </g>
+  <!-- light belly -->
+  <path d="M117.5 64.5 C111 79 88 88 63 84.5 C48 82 39 76 33 69.5 C55 73 92 72 117.5 64.5 Z" fill="#ffb8a3"/>
+  <!-- gill line -->
+  <path d="M97 51 Q91 64 97 77" fill="none" stroke="#8e3426" stroke-width="3" stroke-linecap="round"/>
+  <!-- pectoral fin -->
+  <path d="M87 70 C80 72 76 78 74 83 C82 81 88 77 90 72 Z" fill="#d65a43" stroke="#8e3426" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- eye -->
+  <circle cx="106" cy="58.5" r="5" fill="#ffffff" stroke="#8e3426" stroke-width="2"/>
+  <circle cx="107" cy="58.5" r="2.6" fill="#2b1a2a"/>
+</svg>
